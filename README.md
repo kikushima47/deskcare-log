@@ -10,6 +10,8 @@
 ```text
 index.html                    トップ（カテゴリ絞り込み・人気比較）
 articles/                     記事
+sitemap.xml                   サイトマップ（Search Console 用）
+robots.txt                    クローラー向け設定（sitemap の場所を記載）
 assets/style.css              共通スタイル
 assets/app.js                 絞り込み／並び替え／目次追従
 assets/favicon.svg            ファビコン
@@ -20,3 +22,5 @@ assets/favicon.svg            ファビコン
 ## 記事の追加
 
 `articles/` に HTML を追加し、`index.html` の記事カードからリンクします。各ページの canonical と `og:url` は `https://kikushima47.github.io/deskcare-log/` 配下のURLに合わせてください。
+
+あわせて `sitemap.xml` に新しい記事の `<url>`（`<loc>`・`<lastmod>`）を追加します。トップページの `<lastmod>` も更新日へ書き換えます。
