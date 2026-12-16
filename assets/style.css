@@ -403,7 +403,7 @@ code{font-family:var(--mono);font-size:.86em;background:#eeece2;border-radius:4p
 
 /* ---------- 12. footer ---------- */
 .site-footer{background:#16241f;color:#c9d4cf;padding:52px 0 28px;font-size:.78rem}
-.footer-grid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:36px}
+.footer-grid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:36px}
 .footer-brand{display:flex;align-items:center;gap:11px;color:#fff}
 .footer-brand .brand-mark{width:40px;height:40px}
 .footer-brand .brand-name{font-size:1.06rem}
@@ -786,6 +786,20 @@ table.compare small{display:block;font-size:.66rem;color:var(--muted);font-weigh
   .btn{padding:11px 18px;font-size:.82rem}
   .hero-actions .btn{flex:1}
   .note-stats{gap:12px}
+}
+
+/* ---------- 14b. static pages (about / privacy / contact) ---------- */
+.static-page{max-width:880px;padding-bottom:56px}
+.static-page .article-head h1{font-size:clamp(1.5rem,2.8vw,2.05rem)}
+.static-page .article-body h3{font-size:1.02rem;margin:1.9em 0 .5em;color:var(--brand-ink)}
+.static-page .article-body h2{margin-top:2em}
+.def-list{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius-sm);overflow:hidden;margin:0;padding:0}
+.def-list > div{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:16px;background:var(--paper);padding:13px 18px;font-size:.84rem;line-height:1.8}
+.def-list dt{font-weight:800;color:var(--brand-ink)}
+.def-list dd{margin:0;color:var(--ink-2)}
+.url-break{word-break:break-all;overflow-wrap:anywhere}
+@media (max-width:560px){
+  .def-list > div{grid-template-columns:1fr;gap:3px}
 }
 
 /* ---------- 15. print ---------- */
